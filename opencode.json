@@ -1,0 +1,10 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "permissions": [
+    { "action": "edit", "resource": "*", "effect": "allow" },
+    { "action": "shell", "resource": "*", "effect": "deny" },
+    { "action": "shell", "resource": "npm run *", "effect": "allow" },
+    { "action": "read", "resource": "*.env", "effect": "deny" }
+  ],
+  "shell": "C:\\Users\\DeCell\\AppData\\Local\\Microsoft\\WindowsApps\\pwsh.exe",
+}

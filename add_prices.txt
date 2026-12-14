@@ -1,0 +1,1 @@
+Get-Content .\data.json -Raw | ConvertFrom-Json | ForEach-Object { $_ | Add-Member -MemberType NoteProperty -Name "price" -Value (Get-Random -Minimum 20 -Maximum 100); $_ } | ConvertTo-Json | Out-File -Path "./data_.json"
